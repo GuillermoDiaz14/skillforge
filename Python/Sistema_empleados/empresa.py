@@ -1,5 +1,4 @@
-from Sistema_empleados.empleado import Empleado
-
+from empleado import Empleado
 class Empresa:
     
     def __init__(self, nombre):
